@@ -1,0 +1,20 @@
+{
+  "name": "trail-bun",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build:wasm": "jco componentize dist/index.js -w node_modules/trailbase-wasm/wit -o ./traildepot/wasm/component.wasm",
+    "build": "bun build ./index.ts --outdir ./dist --external \"wasi:*\" && bun build:wasm"
+  },
+  "devDependencies": {
+    "@bytecodealliance/jco": "^1.16.0",
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "trailbase-wasm": "^0.4.0"
+  }
+}
