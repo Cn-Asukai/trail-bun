@@ -1,10 +1,5 @@
 # trail-bun
 
-## 初始化
-
-账号：admin@localhost
-密码：123456
-
 To install dependencies:
 
 ```bash
